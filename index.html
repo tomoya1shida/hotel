@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel</title>
+    <link rel="stylesheet" href="style.css">
+    <header>
+        <img src="logo.png" alt="Hotel Logo" class="header-logo">
+        Welcome to The Grove! Book a room by clicking on "Add Person."
+    </header>
+</head>
+<body>
+    <container id="hotel">
+        <div class="room1">
+            <input class="nameadd" autocomplete="off">
+            <button class="add" onclick="addname('room1')">Add Person</button>
+            <select class="namedel"></select>
+            <button class="remove" onclick="delname('room1')">Remove Person</button>
+            <button class="lock" onclick="lockvalue('room1')">Lock Room For Cleaning</button>
+            <button class="removeall" onclick="wipe('room1')">Remove Everyone</button>
+            <p class="output"></p>
+        </div>
+        <div class="room2">
+            <input class="nameadd" autocomplete="off">
+            <button class="add" onclick="addname('room2')">Add Person</button>
+            <select class="namedel"></select>
+            <button class="remove" onclick="delname('room2')">Remove Person</button>
+            <button class="lock" onclick="lockvalue('room2')">Lock Room For Cleaning</button>
+            <button class="removeall" onclick="wipe('room2')">Remove Everyone</button>
+            <p class="output"></p>
+        </div>
+        <div class="room3">
+            <input class="nameadd" autocomplete="off">
+            <button class="add" onclick="addname('room3')">Add Person</button>
+            <select class="namedel"></select>
+            <button class="remove" onclick="delname('room3')">Remove Person</button>
+            <button class="lock" onclick="lockvalue('room3')">Lock Room For Cleaning</button>
+            <button class="removeall" onclick="wipe('room3')">Remove Everyone</button>
+            <p class="output"></p>
+        </div>
+        <div class="room4">
+            <input class="nameadd" autocomplete="off">
+            <button class="add" onclick="addname('room4')">Add Person</button>
+            <select class="namedel"></select>
+            <button class="remove" onclick="delname('room4')">Remove Person</button>
+            <button class="lock" onclick="lockvalue('room4')">Lock Room For Cleaning</button>
+            <button class="removeall" onclick="wipe('room4')">Remove Everyone</button>
+            <p class="output"></p>
+        </div>
+        <div class="room5">
+            <input class="nameadd" autocomplete="off">
+            <button class="add" onclick="addname('room5')">Add Person</button>
+            <select class="namedel"></select>
+            <button class="remove" onclick="delname('room5')">Remove Person</button>
+            <button class="lock" onclick="lockvalue('room5')">Lock Room For Cleaning</button>
+            <button class="removeall" onclick="wipe('room5')">Remove Everyone</button>
+            <p class="output"></p>
+        </div>
+        <div class="room6">
+            <input class="nameadd" autocomplete="off">
+            <button class="add" onclick="addname('room6')">Add Person</button>
+            <select class="namedel"></select>
+            <button class="remove" onclick="delname('room6')">Remove Person</button>
+            <button class="lock" onclick="lockvalue('room6')">Lock Room For Cleaning</button>
+            <button class="removeall" onclick="wipe('room6')">Remove Everyone</button>
+            <ul class="output"></ul>
+        </div>
+    </container>
+    <div>
+        Check-In List:
+        <ul id="totalChecked"></ul>
+    </div>
+    <div>
+        Check-Out List:
+        <ul id="totalExited"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
